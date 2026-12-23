@@ -1,0 +1,17 @@
+name: 사장님 - 못 채운 빈자리
+description: 취소되거나 비어서 끝내 못 채운 자리가 얼마나 되는지 알려 주세요
+title: "[사장님] 업종 / 동네"
+labels: ["사장님"]
+body:
+  - type: markdown
+    attributes: {value: "이 글은 모두에게 공개됩니다. 전화번호, 손님 정보는 적지 마세요."}
+  - type: input
+    attributes: {label: 업종과 동네, placeholder: "예: 네일샵, 망원동"}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: 최근 2주 동안 못 채운 자리, options: ["0자리", "1~3자리", "4~9자리", "10자리 이상"]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: 지금은 어떻게 채우나요}
+  - type: dropdown
+    attributes: {label: 새 손님으로 채워 준다면 한 자리에 낼 수 있는 돈, options: ["0원", "5,000원까지", "10,000원까지", "20,000원까지", "그 이상"]}
