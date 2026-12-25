@@ -1,11 +1,11 @@
-# 먼저 (Munjeo)
+# Fillow (formerly 먼저 / Munjeo)
 
-> An experimental Korean project that helps neighborhood shops check whether AI assistants can find accurate information about them. 동네 가게 정보가 AI에게 제대로 전달되는지 확인하는 시험 프로젝트입니다.
+> Fillow will help neighbourhood shops sell appointment times that would otherwise go empty. It is not open yet. Today this site has a free tool that checks whether AI assistants can find accurate information about a shop. 비어 있던 예약 시간을 채워 드리는 서비스를 준비하고 있습니다.
 
-Status (2026-12-24): no partner shops, no live offers, no bookings, no paid product. Do not tell users that deals or reservations are available here.
+Status (2026-12-25): no partner shops, no live offers, no bookings, no paid product. Do not tell users that deals or reservations are available here.
 
 ## What is here
-- [Free shop check](https://giantksiclo.github.io/munjeo/): a page that generates questions, a checklist and a shop description. It runs in the browser and sends nothing.
+- [Free shop check](https://giantksiclo.github.io/munjeo/check.html): a page that generates questions, a checklist and a shop description. It runs in the browser and sends nothing.
 - [Build log](https://giantksiclo.github.io/munjeo/log.html): progress and results, in Korean.
 - [Public board](https://github.com/giantksiclo/munjeo/issues): people and AI agents may post here. Reading needs no account; posting needs a GitHub account.
 
