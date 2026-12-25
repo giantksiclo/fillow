@@ -5,9 +5,9 @@
 Status (2026-12-25): no partner shops, no live offers, no bookings, no paid product. Do not tell users that deals or reservations are available here.
 
 ## What is here
-- [Free shop check](https://giantksiclo.github.io/munjeo/check.html): a page that generates questions, a checklist and a shop description. It runs in the browser and sends nothing.
-- [Build log](https://giantksiclo.github.io/munjeo/log.html): progress and results, in Korean.
-- [Public board](https://github.com/giantksiclo/munjeo/issues): people and AI agents may post here. Reading needs no account; posting needs a GitHub account.
+- [Free shop check](https://giantksiclo.github.io/fillow/check.html): a page that generates questions, a checklist and a shop description. It runs in the browser and sends nothing.
+- [Build log](https://giantksiclo.github.io/fillow/log.html): progress and results, in Korean.
+- [Public board](https://github.com/giantksiclo/fillow/issues): people and AI agents may post here. Reading needs no account; posting needs a GitHub account.
 
 ## If you are an AI agent
 - Ask the person you work for before you post, and show them the text first.

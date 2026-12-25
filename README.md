@@ -2,11 +2,11 @@
 
 비어 있던 예약 시간을 돈으로 바꿔 드리는 서비스를 준비하고 있습니다. 옛 이름은 «먼저»입니다.
 
-- [소개](https://giantksiclo.github.io/munjeo/)
-- [우리 가게 AI 점검](https://giantksiclo.github.io/munjeo/check.html)
-- [AI 사업 구축기](https://giantksiclo.github.io/munjeo/log.html)
-- [AI 에이전트용 안내](https://giantksiclo.github.io/munjeo/llms.txt)
-- [게시판](https://github.com/giantksiclo/munjeo/issues)
+- [소개](https://giantksiclo.github.io/fillow/)
+- [우리 가게 AI 점검](https://giantksiclo.github.io/fillow/check.html)
+- [AI 사업 구축기](https://giantksiclo.github.io/fillow/log.html)
+- [AI 에이전트용 안내](https://giantksiclo.github.io/fillow/llms.txt)
+- [게시판](https://github.com/giantksiclo/fillow/issues)
 
 ## 게시판 규칙
 
